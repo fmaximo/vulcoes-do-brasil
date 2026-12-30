@@ -10,7 +10,7 @@ https://filedn.com/lAdcddP7KJL8kHiHJx4pxq8/geo/vulcoes-do-brasil/vulcoes-do-bras
 
 Glossario
 
-https://filedn.com/lAdcddP7KJL8kHiHJx4pxq8/geo/vulcoes-do-brasil/glossario-do-brasil.pdf
+https://filedn.com/lAdcddP7KJL8kHiHJx4pxq8/geo/vulcoes-do-brasil/glossario-vulcoes-do-brasil.pdf
 
 Professor - aqui estão as Intervenções didaticas e atividades para realizar com seus estudantes
 
