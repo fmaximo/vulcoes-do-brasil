@@ -9,3 +9,4 @@ Jogo aberto e gratuito para uso nas escolas
 
 [Professor: - aqui estão as **Intervenções didaticas e atividades** para realizar com seus estudantes:](https://filedn.com/lAdcddP7KJL8kHiHJx4pxq8/geo/vulcoes-do-brasil/intervencoes-vulcoes-do-brasil.pdf)
 
+[Manual e Creditos Separados](https://github.com/fmaximo/vulcoes-do-brasil/blob/main/vulcoes-do-brasil-manual.md)
